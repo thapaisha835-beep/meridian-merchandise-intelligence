@@ -1,0 +1,21 @@
+:root{--ivory:#F8F7F4;--porcelain:#F1F0ED;--white:#FFFFFF;--navy:#202B3C;--side:#2C384A;--action:#42566E;--accent:#8295AC;--champagne:#C3AB82;--graphite:#343A40;--muted:#6B7280;--sage:#557460;--soft-sage:#82998A;--burgundy:#97586A;--mauve:#AD939C;--gold:#A68B55;--border:#E8E9ED;--active:#374457;--hover:#EFEBE3}
+html,body,[data-testid="stAppViewContainer"]{font-family:Inter,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.block-container{padding-top:2.4rem;padding-bottom:3rem;max-width:1580px}
+h1,.wordmark{font-family:"Cormorant Garamond",Georgia,serif!important;letter-spacing:-.035em;font-weight:500!important}
+h1{font-size:2.25rem!important} h3{font-size:1.22rem!important}
+.wordmark{font-size:2.5rem;line-height:1.12;color:white}.brandline,.crumb{letter-spacing:.14em;text-transform:uppercase;font-size:.68rem;font-weight:650}.brandline{color:#d7c7aa;margin:5px 0 12px}.crumb{color:#5e6a7a}
+.byline{color:#d3d9e2;font-size:.82rem;line-height:1.45;margin-bottom:24px}
+[data-testid="stSidebar"] [role="radiogroup"] label{padding:.55rem .65rem;border-left:3px solid transparent;border-radius:4px;transition:background .16s}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked){background:var(--active);border-color:var(--champagne)}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover{background:var(--side)}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:.5rem 0 1rem}
+.metric{background:white;padding:16px 18px}.metric strong{display:block;font-size:clamp(1.5rem,2.25vw,2.2rem);font-weight:530;letter-spacing:-.045em;color:var(--navy)}
+.metric span,.metric small{font-size:.78rem;color:#515d6d}.metric small{display:block;margin-top:.2rem}.metric:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+[data-testid="stVerticalBlockBorderWrapper"]{background:var(--white)}
+@media(max-width:850px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{padding:12px}.block-container{padding-top:3.3rem}}
+
+[data-testid="stSidebar"] [role="radiogroup"] label{width:100%}
+[data-testid="stSidebar"] [role="radiogroup"] label:focus-within{outline:2px solid var(--champagne)}
+[data-testid="stMainBlockContainer"]{padding-left:clamp(1.25rem,4vw,4rem);padding-right:clamp(1.25rem,4vw,4rem)}
+[data-testid="stCaptionContainer"] p{color:#566372}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p{color:#d3d9e2}
